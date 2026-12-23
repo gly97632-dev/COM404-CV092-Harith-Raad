@@ -1,0 +1,50 @@
+{
+  "test_images": 176,
+  "gt": 249,
+  "predicted": 558,
+  "tp": 136,
+  "fp": 422,
+  "fn": 113,
+  "proposal_hits": 164,
+  "proposal_recall": 0.6586345381526104,
+  "precision": 0.24372759856630824,
+  "recall": 0.5461847389558233,
+  "matched_correct": 135,
+  "classification_accuracy": 0.9926470588235294,
+  "class_aware_precision": 0.24193548387096775,
+  "class_aware_recall": 0.5421686746987951,
+  "confusion": [
+    [
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      103,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      17
+    ]
+  ],
+  "train_images": 701,
+  "training_crop_counts": {
+    "background": 20342,
+    "trafficlight": 425,
+    "stop": 269,
+    "speedlimit": 1948,
+    "crosswalk": 456
+  }
+}

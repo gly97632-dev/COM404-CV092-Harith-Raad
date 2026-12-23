@@ -1,0 +1,1 @@
+Original Road Sign Detection dataset; held-out annotations/road679.xml. Resized to at most 720 px and JPEG encoded.
